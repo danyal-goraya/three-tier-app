@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>3-Tier DevOps Demo - Task Manager | Danyal Ahmad</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #eef2f7; margin: 0; }
+    header { background: #1f3a5f; color: #fff; padding: 24px; text-align: center; }
+    header h1 { margin: 0 0 6px; }
+    header p { margin: 0; opacity: .85; }
+    main { max-width: 640px; margin: 30px auto; background: #fff; padding: 24px; border-radius: 8px;
+           box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+    form { display: flex; gap: 8px; margin-bottom: 18px; }
+    input { flex: 1; padding: 10px; font-size: 15px; border: 1px solid #c5cdd8; border-radius: 4px; }
+    button { padding: 10px 16px; border: 0; border-radius: 4px; background: #2e7d32; color: #fff; cursor: pointer; }
+    ul { list-style: none; padding: 0; margin: 0; }
+    li { display: flex; justify-content: space-between; align-items: center; padding: 10px;
+         border-bottom: 1px solid #eee; }
+    li button { background: #c62828; padding: 6px 10px; }
+    .stack { text-align: center; color: #555; font-size: 13px; margin-top: 18px; }
+    #status { font-size: 13px; color: #2e7d32; margin-bottom: 10px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Task Manager - Danyal Ahmad (FA23-BCS-075)</h1>
+    <p>3-Tier DevOps Demo deployed by Jenkins on AWS EC2</p>
+  </header>
+  <main>
+    <div id="status">Checking backend...</div>
+    <form id="task-form">
+      <input id="task-input" placeholder="Enter a new task" autocomplete="off">
+      <button id="add-btn" type="submit">Add Task</button>
+    </form>
+    <ul id="task-list"></ul>
+    <p class="stack">Frontend: Nginx &nbsp;|&nbsp; Backend: Node.js / Express &nbsp;|&nbsp; Database: PostgreSQL</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
